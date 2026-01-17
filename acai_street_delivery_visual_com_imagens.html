@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Açaí Street Delivery</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#140021;color:#fff}
+header{background:linear-gradient(135deg,#6a00ff,#b300ff);padding:20px;text-align:center}
+header h1{margin:0;font-size:28px}
+header p{margin:5px 0 0}
+.hero{background:url('https://images.unsplash.com/photo-1598970434795-0c54fe7c0642') center/cover no-repeat;height:220px;display:flex;align-items:center;justify-content:center;text-align:center}
+.hero h2{background:rgba(0,0,0,0.6);padding:15px;border-radius:12px}
+.container{padding:15px;max-width:700px;margin:auto}
+.card{background:#1f0033;border-radius:16px;padding:15px;margin-bottom:15px;box-shadow:0 8px 20px rgba(0,0,0,0.3)}
+.card h3{margin-top:0}
+.sizes{display:flex;gap:10px}
+.size{flex:1;background:#2d004d;border-radius:12px;padding:10px;text-align:center}
+.size img{width:100%;border-radius:10px;height:90px;object-fit:cover}
+.options label{display:block;margin-bottom:6px}
+.delivery-options label{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+button{width:100%;padding:14px;border:none;border-radius:14px;background:linear-gradient(135deg,#ff0080,#ff6600);color:#fff;font-size:18px;font-weight:bold;cursor:pointer}
+.footer{text-align:center;font-size:13px;opacity:.8;margin:20px 0}
+.icon{color:#ff66ff}
+</style>
+</head>
+<body>
+<header>
+<h1>🍧 Açaí Street Delivery</h1>
+<p>❄️ Frio maluco que vicia • 12h às 22h</p>
+</header>
+<div class="hero">
+<h2>Açaí cremoso, gelado e insano 🤍</h2>
+</div>
+<div class="container">
+<div class="card">
+<h3><i class="fa-solid fa-bowl-food icon"></i> Escolha o tamanho</h3>
+<div class="sizes">
+<div class="size"><img src="https://images.unsplash.com/photo-1604909052743-94e838986d24"><p>300ml<br>R$13</p></div>
+<div class="size"><img src="https://images.unsplash.com/photo-1629385701021-28f09c17d8e1"><p>500ml<br>R$16</p></div>
+<div class="size"><img src="https://images.unsplash.com/photo-1590080877777-7b2a8c9e3b31"><p>700ml<br>R$20</p></div>
+</div>
+</div>
+<div class="card">
+<h3><i class="fa-solid fa-ice-cream icon"></i> Acompanhamentos</h3>
+<p>Até 3 inclusos • adicional R$3</p>
+<div class="options">
+<label><input type="checkbox"> Leite em pó</label>
+<label><input type="checkbox"> Leite condensado</label>
+<label><input type="checkbox"> Granola</label>
+<label><input type="checkbox"> Banana</label>
+<label><input type="checkbox"> Morango</label>
+<label><input type="checkbox"> Manga</label>
+<label><input type="checkbox"> Paçoca</label>
+</div>
+</div>
+<div class="card">
+<h3><i class="fa-solid fa-motorcycle icon"></i> Taxa de entrega</h3>
+<div class="delivery-options">
+<label><input type="radio" name="taxa"> Muito próximo – R$5</label>
+<label><input type="radio" name="taxa"> Próximo – R$10</label>
+<label><input type="radio" name="taxa"> Médio – R$15</label>
+<label><input type="radio" name="taxa"> Longe – R$20</label>
+<p>🆓 Grátis acima de R$50</p>
+</div>
+</div>
+<button>Finalizar pedido no WhatsApp</button>
+<div class="footer">Entrega própria • Açaí Street Delivery</div>
+</div>
+</body>
+</html>
